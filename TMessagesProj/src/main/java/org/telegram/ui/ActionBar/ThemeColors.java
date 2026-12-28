@@ -23,11 +23,11 @@ public class ThemeColors {
         defaultColors[key_dialogBackground] = 0xffffffff;
         defaultColors[key_dialogBackgroundGray] = 0xfff0f0f0;
         defaultColors[key_dialogTextBlack] = 0xff222222;
-        defaultColors[key_dialogTextLink] = 0xff2678b6;
+        defaultColors[key_dialogTextLink] = 0xffD96B91;
         defaultColors[key_dialogLinkSelection] = 0x3362a9e3;
-        defaultColors[key_dialogTextBlue] = 0xff2f8cc9;
-        defaultColors[key_dialogTextBlue2] = 0xff3a95d5;
-        defaultColors[key_dialogTextBlue4] = 0xff19a7e8;
+        defaultColors[key_dialogTextBlue] = 0xffE27DA0;
+        defaultColors[key_dialogTextBlue2] = 0xffE889A9;
+        defaultColors[key_dialogTextBlue4] = 0xffEA7EA6;
         defaultColors[key_dialogTextGray] = 0xff348bc1;
         defaultColors[key_dialogTextGray2] = 0xff757575;
         defaultColors[key_dialogTextGray3] = 0xff999999;
@@ -35,21 +35,21 @@ public class ThemeColors {
         defaultColors[key_dialogTextHint] = 0xff979797;
         defaultColors[key_dialogIcon] = 0xff676b70;
         defaultColors[key_dialogGrayLine] = 0xffd2d2d2;
-        defaultColors[key_dialogTopBackground] = 0xff6fb2e5;
+        defaultColors[key_dialogTopBackground] = 0xffF4A6C0;
         defaultColors[key_dialogInputField] = 0xffdbdbdb;
-        defaultColors[key_dialogInputFieldActivated] = 0xff37a9f0;
-        defaultColors[key_dialogCheckboxSquareBackground] = 0xff43a0df;
+        defaultColors[key_dialogInputFieldActivated] = 0xffF08DB1;
+        defaultColors[key_dialogCheckboxSquareBackground] = 0xffE989A8;
         defaultColors[key_dialogCheckboxSquareCheck] = 0xffffffff;
         defaultColors[key_dialogCheckboxSquareUnchecked] = 0xff737373;
         defaultColors[key_dialogCheckboxSquareDisabled] = 0xffb0b0b0;
         defaultColors[key_dialogRadioBackground] = 0xffb3b3b3;
-        defaultColors[key_dialogRadioBackgroundChecked] = 0xff37a9f0;
-        defaultColors[key_dialogLineProgress] = 0xff527da3;
+        defaultColors[key_dialogRadioBackgroundChecked] = 0xffF08DB1;
+        defaultColors[key_dialogLineProgress] = 0xffE58AA8;
         defaultColors[key_dialogLineProgressBackground] = 0xffdbdbdb;
-        defaultColors[key_dialogButton] = 0xff4991cc;
+        defaultColors[key_dialogButton] = 0xffE889A9;
         defaultColors[key_dialogButtonSelector] = 0x0f000000;
         defaultColors[key_dialogScrollGlow] = 0xfff5f6f7;
-        defaultColors[key_dialogRoundCheckBox] = 0xff4cb4f5;
+        defaultColors[key_dialogRoundCheckBox] = 0xffF29ABB;
         defaultColors[key_dialogRoundCheckBoxCheck] = 0xffffffff;
         defaultColors[key_dialogCameraIcon] = 0xffffffff;
         defaultColors[key_dialog_inlineProgressBackground] = 0xf6f0f2f5;
@@ -58,7 +58,7 @@ public class ThemeColors {
         defaultColors[key_dialogSearchHint] = 0xff98a0a7;
         defaultColors[key_dialogSearchIcon] = 0xffa1a8af;
         defaultColors[key_dialogSearchText] = 0xff222222;
-        defaultColors[key_dialogFloatingButton] = 0xff4cb4f5;
+        defaultColors[key_dialogFloatingButton] = 0xffF29ABB;
         defaultColors[key_dialogFloatingButtonPressed] = 0x0f000000;
         defaultColors[key_dialogFloatingIcon] = 0xffffffff;
         defaultColors[key_dialogShadowLine] = 0x12000000;
@@ -71,17 +71,17 @@ public class ThemeColors {
         defaultColors[key_windowBackgroundUnchecked] = 0xff9da7b1;
         defaultColors[key_windowBackgroundChecked] = 0xff579ed9;
         defaultColors[key_windowBackgroundCheckText] = 0xffffffff;
-        defaultColors[key_progressCircle] = 0xff1c93e3;
+        defaultColors[key_progressCircle] = 0xffE989A8;
         defaultColors[key_windowBackgroundWhiteGrayIcon] = 0xff81868b;
-        defaultColors[key_windowBackgroundWhiteBlueText] = 0xff4092cd;
-        defaultColors[key_windowBackgroundWhiteBlueText2] = 0xff3a95d5;
-        defaultColors[key_windowBackgroundWhiteBlueText3] = 0xff2678b6;
-        defaultColors[key_windowBackgroundWhiteBlueText4] = 0xff1c93e3;
+        defaultColors[key_windowBackgroundWhiteBlueText] = 0xffE889A9;
+        defaultColors[key_windowBackgroundWhiteBlueText2] = 0xffE889A9;
+        defaultColors[key_windowBackgroundWhiteBlueText3] = 0xffD96B91;
+        defaultColors[key_windowBackgroundWhiteBlueText4] = 0xffE989A8;
         defaultColors[key_windowBackgroundWhiteBlueText5] = 0xff4c8eca;
         defaultColors[key_windowBackgroundWhiteBlueText6] = 0xff3a8ccf;
         defaultColors[key_windowBackgroundWhiteBlueText7] = 0xff377aae;
-        defaultColors[key_windowBackgroundWhiteBlueButton] = 0xff1e88d3;
-        defaultColors[key_windowBackgroundWhiteBlueIcon] = 0xff379de5;
+        defaultColors[key_windowBackgroundWhiteBlueButton] = 0xffE47C9F;
+        defaultColors[key_windowBackgroundWhiteBlueIcon] = 0xffEA8BAC;
         defaultColors[key_windowBackgroundWhiteGreenText] = 0xff26972c;
         defaultColors[key_windowBackgroundWhiteGreenText2] = 0xff37a818;
         defaultColors[key_text_RedRegular] = 0xffcc2929;
@@ -97,38 +97,38 @@ public class ThemeColors {
         defaultColors[key_windowBackgroundWhiteGrayText8] = 0xff6d6d72;
         defaultColors[key_windowBackgroundWhiteBlackText] = 0xff222222;
         defaultColors[key_windowBackgroundWhiteHintText] = 0xffa8a8a8;
-        defaultColors[key_windowBackgroundWhiteValueText] = 0xff3a95d5;
-        defaultColors[key_windowBackgroundWhiteLinkText] = 0xff2678b6;
+        defaultColors[key_windowBackgroundWhiteValueText] = 0xffE889A9;
+        defaultColors[key_windowBackgroundWhiteLinkText] = 0xffD96B91;
         defaultColors[key_windowBackgroundWhiteLinkSelection] = 0x3362a9e3;
-        defaultColors[key_windowBackgroundWhiteBlueHeader] = 0xff3a95d5;
+        defaultColors[key_windowBackgroundWhiteBlueHeader] = 0xffE889A9;
         defaultColors[key_windowBackgroundWhiteInputField] = 0xffdbdbdb;
-        defaultColors[key_windowBackgroundWhiteInputFieldActivated] = 0xff37a9f0;
+        defaultColors[key_windowBackgroundWhiteInputFieldActivated] = 0xffF08DB1;
         defaultColors[key_switchTrack] = 0xffb0b5ba;
-        defaultColors[key_switchTrackChecked] = 0xff52ade9;
+        defaultColors[key_switchTrackChecked] = 0xffEF9AB9;
         defaultColors[key_switchTrackBlue] = 0xff828e99;
-        defaultColors[key_switchTrackBlueChecked] = 0xff3c88c7;
+        defaultColors[key_switchTrackBlueChecked] = 0xffDD789D;
         defaultColors[key_switchTrackBlueThumb] = 0xffffffff;
         defaultColors[key_switchTrackBlueThumbChecked] = 0xffffffff;
         defaultColors[key_switchTrackBlueSelector] = 0x17404a53;
         defaultColors[key_switchTrackBlueSelectorChecked] = 0x21024781;
         defaultColors[key_switch2Track] = 0xfff57e7e;
-        defaultColors[key_switch2TrackChecked] = 0xff52ade9;
-        defaultColors[key_checkboxSquareBackground] = 0xff43a0df;
+        defaultColors[key_switch2TrackChecked] = 0xffEF9AB9;
+        defaultColors[key_checkboxSquareBackground] = 0xffE989A8;
         defaultColors[key_checkboxSquareCheck] = 0xffffffff;
         defaultColors[key_checkboxSquareUnchecked] = 0xff737373;
         defaultColors[key_checkboxSquareDisabled] = 0xffb0b0b0;
         defaultColors[key_listSelector] = 0x0f000000;
         defaultColors[key_radioBackground] = 0xffb3b3b3;
-        defaultColors[key_radioBackgroundChecked] = 0xff37a9f0;
+        defaultColors[key_radioBackgroundChecked] = 0xffF08DB1;
         defaultColors[key_windowBackgroundGray] = 0xfff0f0f0;
         defaultColors[key_windowBackgroundGrayShadow] = 0xff000000;
         defaultColors[key_emptyListPlaceholder] = 0xff959595;
         defaultColors[key_divider] = 0xffd9d9d9;
         defaultColors[key_graySection] = 0xfff5f5f5;
         defaultColors[key_graySectionText] = 0xff82878A;
-        defaultColors[key_contextProgressInner1] = 0xffbfdff6;
-        defaultColors[key_contextProgressOuter1] = 0xff2b96e2;
-        defaultColors[key_contextProgressInner2] = 0xffbfdff6;
+        defaultColors[key_contextProgressInner1] = 0xffFADCE7;
+        defaultColors[key_contextProgressOuter1] = 0xffE889A9;
+        defaultColors[key_contextProgressInner2] = 0xffFADCE7;
         defaultColors[key_contextProgressOuter2] = 0xffffffff;
         defaultColors[key_contextProgressInner3] = 0xffb3b3b3;
         defaultColors[key_contextProgressOuter3] = 0xffffffff;
@@ -160,10 +160,10 @@ public class ThemeColors {
         defaultColors[key_avatar_background2Blue] = 0xff408ACF;
         defaultColors[key_avatar_background2Pink] = 0xffD95574;
 
-        defaultColors[key_avatar_backgroundInProfileBlue] = 0xff5085b1;
-        defaultColors[key_avatar_backgroundActionBarBlue] = 0xff598fba;
+        defaultColors[key_avatar_backgroundInProfileBlue] = 0xffE58BAA;
+        defaultColors[key_avatar_backgroundActionBarBlue] = 0xffE78DAE;
         defaultColors[key_avatar_subtitleInProfileBlue] = 0xffd7eafa;
-        defaultColors[key_avatar_actionBarSelectorBlue] = 0xff4981ad;
+        defaultColors[key_avatar_actionBarSelectorBlue] = 0xffDC7E9E;
         defaultColors[key_avatar_actionBarIconBlue] = 0xffffffff;
 
         defaultColors[key_avatar_nameInMessageRed] = 0xffca5650;
@@ -174,14 +174,14 @@ public class ThemeColors {
         defaultColors[key_avatar_nameInMessageBlue] = 0xff4e92cc;
         defaultColors[key_avatar_nameInMessagePink] = 0xffCF5C95;
 
-        defaultColors[key_actionBarDefault] = 0xff527da3;
+        defaultColors[key_actionBarDefault] = 0xffE58AA8;
         defaultColors[key_actionBarDefaultIcon] = 0xffffffff;
         defaultColors[key_actionBarActionModeDefault] = 0xffffffff;
         defaultColors[key_actionBarActionModeDefaultTop] = 0x10000000;
         defaultColors[key_actionBarActionModeDefaultIcon] = 0xff676a6f;
         defaultColors[key_actionBarDefaultTitle] = 0xffffffff;
         defaultColors[key_actionBarDefaultSubtitle] = 0xffd5e8f7;
-        defaultColors[key_actionBarDefaultSelector] = 0xff406d94;
+        defaultColors[key_actionBarDefaultSelector] = 0xffD77A9A;
         defaultColors[key_actionBarWhiteSelector] = 0x1d000000;
         defaultColors[key_actionBarDefaultSearch] = 0xffffffff;
         defaultColors[key_actionBarDefaultSearchPlaceholder] = 0x88ffffff;
@@ -193,7 +193,7 @@ public class ThemeColors {
         defaultColors[key_actionBarTabActiveText] = 0xffffffff;
         defaultColors[key_actionBarTabUnactiveText] = 0xffd5e8f7;
         defaultColors[key_actionBarTabLine] = 0xffffffff;
-        defaultColors[key_actionBarTabSelector] = 0xff406d94;
+        defaultColors[key_actionBarTabSelector] = 0xffD77A9A;
 
         defaultColors[key_actionBarBrowser] = 0xffffffff;
 
@@ -208,7 +208,7 @@ public class ThemeColors {
         defaultColors[key_chats_unreadCounter] = 0xff4ecc5e;
         defaultColors[key_chats_unreadCounterMuted] = 0xffc6c9cc;
         defaultColors[key_chats_unreadCounterText] = 0xffffffff;
-        defaultColors[key_chats_archiveBackground] = 0xff66a9e0;
+        defaultColors[key_chats_archiveBackground] = 0xffF0A2BD;
         defaultColors[key_chats_archivePinBackground] = 0xff9faab3;
         defaultColors[key_chats_archiveIcon] = 0xffffffff;
         defaultColors[key_chats_archiveText] = 0xffffffff;
@@ -221,12 +221,12 @@ public class ThemeColors {
         defaultColors[key_chats_messageArchived] = 0xff919191;
         defaultColors[key_chats_message_threeLines] = 0xff8e9091;
         defaultColors[key_chats_draft] = 0xffdd4b39;
-        defaultColors[key_chats_nameMessage] = 0xff3c7eb0;
+        defaultColors[key_chats_nameMessage] = 0xffD97B9B;
         defaultColors[key_chats_nameMessageArchived] = 0xff8b8d8f;
         defaultColors[key_chats_nameMessage_threeLines] = 0xff424449;
         defaultColors[key_chats_nameMessageArchived_threeLines] = 0xff5e5e5e;
-        defaultColors[key_chats_attachMessage] = 0xff3c7eb0;
-        defaultColors[key_chats_actionMessage] = 0xff3c7eb0;
+        defaultColors[key_chats_attachMessage] = 0xffD97B9B;
+        defaultColors[key_chats_actionMessage] = 0xffD97B9B;
         defaultColors[key_chats_date] = 0xff95999C;
         defaultColors[key_chats_pinnedOverlay] = 0x08000000;
         defaultColors[key_chats_tabletSelectedOverlay] = 0x0f000000;
@@ -241,7 +241,7 @@ public class ThemeColors {
         defaultColors[key_chats_mentionIcon] = 0xffffffff;
         defaultColors[key_chats_menuBackground] = 0xffffffff;
         defaultColors[key_chats_menuItemText] = 0xff444444;
-        defaultColors[key_chats_menuItemCheck] = 0xff598fba;
+        defaultColors[key_chats_menuItemCheck] = 0xffE78DAE;
         defaultColors[key_chats_menuItemIcon] = 0xff889198;
         defaultColors[key_chats_menuName] = 0xffffffff;
         defaultColors[key_chats_menuPhone] = 0xffffffff;
@@ -249,9 +249,9 @@ public class ThemeColors {
         defaultColors[key_chats_actionIcon] = 0xffffffff;
         defaultColors[key_chats_actionBackground] = 0xff65a9e0;
         defaultColors[key_chats_actionPressedBackground] = 0xff569dd6;
-        defaultColors[key_chats_menuTopBackgroundCats] = 0xff598fba;
+        defaultColors[key_chats_menuTopBackgroundCats] = 0xffE78DAE;
         defaultColors[key_chats_archivePullDownBackground] = 0xffc6c9cc;
-        defaultColors[key_chats_archivePullDownBackgroundActive] = 0xff66a9e0;
+        defaultColors[key_chats_archivePullDownBackgroundActive] = 0xffF0A2BD;
 
         defaultColors[key_chat_attachCheckBoxCheck] = 0xffffffff;
         defaultColors[key_chat_attachCheckBoxBackground] = 0xff39b2f7;
@@ -300,8 +300,8 @@ public class ThemeColors {
         defaultColors[key_chat_outMediaIconSelected] = 0xffe1f8cf;
         defaultColors[key_chat_messageTextIn] = 0xff000000;
         defaultColors[key_chat_messageTextOut] = 0xff000000;
-        defaultColors[key_chat_messageLinkIn] = 0xff2678b6;
-        defaultColors[key_chat_messageLinkOut] = 0xff2678b6;
+        defaultColors[key_chat_messageLinkIn] = 0xffD96B91;
+        defaultColors[key_chat_messageLinkOut] = 0xffD96B91;
         defaultColors[key_chat_serviceText] = 0xffffffff;
         defaultColors[key_chat_serviceLink] = 0xffffffff;
         defaultColors[key_chat_serviceIcon] = 0xffffffff;
@@ -515,7 +515,7 @@ public class ThemeColors {
         defaultColors[key_chat_mediaLoaderPhotoIconSelected] = 0xffd9d9d9;
         defaultColors[key_chat_serviceBackgroundSelector] = 0x20ffffff;
 
-        defaultColors[key_profile_creatorIcon] = 0xff3a95d5;
+        defaultColors[key_profile_creatorIcon] = 0xffE889A9;
         defaultColors[key_profile_actionIcon] = 0xff81868a;
         defaultColors[key_profile_actionBackground] = 0xffffffff;
         defaultColors[key_profile_actionPressedBackground] = 0xfff2f2f2;
@@ -525,7 +525,7 @@ public class ThemeColors {
         defaultColors[key_profile_status] = 0xffd7eafa;
 
         defaultColors[key_profile_tabText] = 0xff878c90;
-        defaultColors[key_profile_tabSelectedText] = 0xff3a95d5;
+        defaultColors[key_profile_tabSelectedText] = 0xffE889A9;
         defaultColors[key_profile_tabSelectedLine] = 0xff4fa6e9;
         defaultColors[key_profile_tabSelector] = 0x0f000000;
 
@@ -618,7 +618,7 @@ public class ThemeColors {
         defaultColors[key_login_progressInner] = 0xffe1eaf2;
         defaultColors[key_login_progressOuter] = 0xff62a0d0;
 
-        defaultColors[key_picker_enabledButton] = 0xff19a7e8;
+        defaultColors[key_picker_enabledButton] = 0xffEA7EA6;
         defaultColors[key_picker_disabledButton] = 0xff999999;
         defaultColors[key_picker_badge] = 0xff29b6f7;
         defaultColors[key_picker_badgeText] = 0xffffffff;
@@ -732,7 +732,7 @@ public class ThemeColors {
         defaultColors[key_voipgroup_mutedByAdminMuteButton] = 0x7F78A3FF;
         defaultColors[key_voipgroup_mutedByAdminMuteButtonDisabled] = 0x3378A3FF;
         defaultColors[key_voipgroup_windowBackgroundWhiteInputField] = 0xffdbdbdb;
-        defaultColors[key_voipgroup_windowBackgroundWhiteInputFieldActivated] = 0xff37a9f0;
+        defaultColors[key_voipgroup_windowBackgroundWhiteInputFieldActivated] = 0xffF08DB1;
 
         defaultColors[key_chat_outReactionButtonBackground] = 0xff78c272;
         defaultColors[key_chat_inReactionButtonBackground] = 0xff72b5e8;
