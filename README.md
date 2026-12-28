@@ -1,5 +1,9 @@
 # SanviGram
 
+<p align="center">
+  <img src="TMessagesProj/src/main/res/drawable-nodpi/sanvi_icon.webp" alt="SanviGram app icon" width="180" />
+</p>
+
 SanviGram is an independent Android messaging client based on [AyuGram4A](https://github.com/AyuGram/AyuGram4A), itself based on exteraGram and Telegram.
 
 ## Project identity
