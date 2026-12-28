@@ -1,139 +1,35 @@
-# AyuGram for Android
+# SanviGram
 
-![AyuGram Logo](.github/AyuGram.png)
+SanviGram is an independent Android messaging client based on [AyuGram4A](https://github.com/AyuGram/AyuGram4A), itself based on exteraGram and Telegram.
 
-## What's this fork even about?
+## Project identity
 
-**Is it just exteraGram+Telegraher?**
+- App name: **SanviGram**
+- Android application ID: `com.sanvigram.messenger`
+- Upstream base: AyuGram4A (`rewrite` branch)
+- Planned visual identity: soft baby-pink accents with a light interface and rose accents in dark mode.
 
-**AyuGram4A** is a fork of [exteraGram](https://github.com/exteraSquad/exteraGram) with
-some patches from [Telegraher](https://github.com/nikitasius/Telegraher).
+## Build status
 
-But it's not just exteraGram with Telegraher's commits, **it's a fully reworked version**.
+This repository contains the upstream source plus initial SanviGram branding changes. It is **not yet a verified build**.
 
-The main difference between AyuGram and Telegraher is that AyuGram **saves** your messages history,
-while Telegraher just **caches** them.
-It means that you can clean your cache and still have all saved messages.
+The upstream project documents additional setup before compiling:
+- Complete the AyuGram-specific `AyuMessageUtils` and `AyuHistoryHook` implementation required by upstream.
+- Ensure the proprietary AyuGram submodule is accessible and initialized.
+- Provide a valid `google-services.json` for `com.sanvigram.messenger`.
+- Create a local `API_KEYS` file with your own Telegram API ID/hash and Maps API key.
+- Configure a release signing keystore and credentials locally or through protected CI secrets.
 
-Also, AyuGram has **full ghost mode**.
-It allows you to hide your online status from other users, even if you send them
-a message.
+Do not commit API keys, Firebase config, signing files, passwords, or session data to this repository.
 
-*And, well, it's not an Iranian Telegram fork with floating TV or something.*
+The upstream build command is:
 
-## Features list
-
-### Telegraher's patches:
-
-- Built with official keys
-- Screenshots in secret chats
-- No emulator detection
-- No ads
-
-### Reworked Telegraher's patches:
-
-- Save chats where you were banned/kicked
-- Expire button for TTL photos/videos
-- ...something else probably
-
-### Our features:
-
-- Full ghost mode (flexible)
-- Messages history (flexible)
-- Message filters (e.g. hide ads)
-- Customizable edited/deleted marks
-- Local Telegram Premium
-- Sync read states and message history with AyuSync
-- Up to stream Telegram version (*snidely*)
-
-Note that we use **Crashlytics**.
-If you don't want to send crash reports, you can disable it in **exteraGram Preferences**.
-
-**AyuGram4A** does **NOT** include proprietary **exteraGram** features.
-
-## Preview
-
-💖 **Made with extera's Monet theme.**
-
-<img src='.github/demos/demo1.png' width='210'> <img src='.github/demos/demo2.png' width='210'>
-
-<img src='.github/demos/demo3.png' width='210'> <img src='.github/demos/demo4.png' width='210'>
-
-<img src='.github/demos/demo5.png' width='210'> <img src='.github/demos/demo6.png' width='210'>
-
-## Downloads?
-
-Follow our **[Telegram channel](https://t.me/ayugram1338)** and join our [chat](https://t.me/ayugramchat)!
-
-Preview versions can be downloaded
-from the **[dedicated topic](https://t.me/ayugramchat/1238)**.
-
-## Want to throw some money?
-
-Developing AyuGram is not such a simple task.
-**We'd be grateful for any donation <3**
-
-All available methods can be found **[here](https://ayusync.cloud/ui/donate)**.
-
-## AyuSync? What is it?
-
-**AyuSync** is our synchronization service.
-You can either use official server or host your own.
-It can sync read states and message history.
-
-Server backend can be found **[here](https://github.com/AyuGram/AyuSyncBackend)**.
-
-## Want to contribute?
-
-I'd be grateful for any contribution, since I don't really like Java. :)
-
-**Work on any feature you want.**
-
-## Want to fork?
-
-Well, just fork it.
-
-**But please, don't forget to mention us in your README.**
-
-## How to build
-
-1. Clone source code using `git clone https://github.com/AyuGram/AyuGram4A.git`
-2. Open the project in Android Studio. It should be opened, **not imported**
-3. Implement the `AyuMessageUtils` & `AyuHistoryHook` classes. It's not that hard, but if you're
-   making your **very** own fork, then you should take some time to write this part of code. Or you can search for a reversed version :)
-4. Replace `google-services.json` (we don't want to see crash reports from your app...)
-5. Generate application certificate and fill API_KEYS:
-   ```
-   APP_ID = 6
-   APP_HASH = "eb06d4abfb49dc3eeb1aeb98ae0f581e"
-   MAPS_V2_API = abcdef12345678
-   
-   SIGNING_KEY_PASSWORD = password
-   SIGNING_KEY_ALIAS = alias
-   SIGNING_KEY_STORE_PASSWORD = password
-   ```
-6. You are ready to compile `AyuGram`
-
-- **AyuGram** can be built with **Android Studio** or from the command line with **Gradle**:
-
-```
+```bash
 ./gradlew assembleAfatRelease
 ```
 
-## AyuGram Localization
+A successful build and install test are required before publishing an APK.
 
-[![Crowdin](https://badges.crowdin.net/ayugram/localized.svg)](https://crowdin.com/project/ayugram)
-[![Crowdin](https://badges.crowdin.net/exteralocales/localized.svg)](https://crowdin.com/project/exteralocales)
+## Upstream credits and license
 
-We have our own **[Crowdin](https://crowdin.com/project/ayugram)**.
-
-But since **AyuGram** is based on **exteraGram**, also join their project
-at **[Crowdin](https://crowdin.com/project/exteralocales)**!
-
-## Credits
-
-- **[exteraGram](https://github.com/exteraSquad/exteraGram)**
-- [Telegraher](https://github.com/nikitasius/Telegraher)
-- [Cherrygram](https://github.com/arsLan4k1390/Cherrygram)
-- [Nagram](https://github.com/NextAlone/Nagram)
-- [Telegram FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS)
+SanviGram retains the upstream project's license and notices. See [LICENSE](LICENSE) and the [AyuGram4A project](https://github.com/AyuGram/AyuGram4A) for upstream credits and source details.
