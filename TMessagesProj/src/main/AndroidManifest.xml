@@ -118,6 +118,9 @@
     <!-- AyuGram: remove for release `usesCleartextTraffic` -->
     <application
         android:name=".ApplicationLoader"
+        android:icon="@drawable/sanvi_icon"
+        android:roundIcon="@drawable/sanvi_icon"
+        android:label="@string/AppName"
         android:allowAudioPlaybackCapture="true"
         android:allowBackup="true"
         android:backupAgent=".BackupAgent"
@@ -141,6 +144,7 @@
             android:name="com.exteragram.messenger.DefaultIcon"
             android:enabled="true"
             android:exported="true"
+            android:label="@string/AppName"
             android:icon="@drawable/sanvi_icon"
             android:roundIcon="@drawable/sanvi_icon"
             android:targetActivity="org.telegram.ui.LaunchActivity">
