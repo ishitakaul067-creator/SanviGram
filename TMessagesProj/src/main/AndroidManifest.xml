@@ -141,8 +141,8 @@
             android:name="com.exteragram.messenger.DefaultIcon"
             android:enabled="true"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
-            android:roundIcon="@mipmap/ic_launcher"
+            android:icon="@drawable/sanvi_icon"
+            android:roundIcon="@drawable/sanvi_icon"
             android:targetActivity="org.telegram.ui.LaunchActivity">
 
             <intent-filter>
